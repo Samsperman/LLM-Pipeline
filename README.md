@@ -1,5 +1,3 @@
----
-
 # LLM-пайплайн: Классификация отзывов через WormSoft API
 
 ## Описание задачи
@@ -22,7 +20,7 @@
 ```
 llm-pipeline/
 ├── .env                 # Переменные окружения
-├── pipeline.py          # Python-скрипт 
+├── pipeline.py          # Python-скрипт
 ├── requirements.txt     # Зависимости Python
 ├── README.md            # Документация
 ├── data/
@@ -55,7 +53,7 @@ export WORMSOFT_API_KEY="sk-ваш-ключ-здесь"
 python pipeline.py
 ```
 
-или ввести в `.env`:  
+или ввести в `.env`:
 ```
 WORMSOFT_API_KEY="sk-ваш-ключ-здесь"
 ```
@@ -159,10 +157,7 @@ id,review_text
 - Между батчами выдерживается пауза для соблюдения rate limits.
 
 ## Автор
-
 Задание 2. Аналитик данных.
 
----
-
-
+Урнов Семён Павлович Б9123-01.03.02ии
 
